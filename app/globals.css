@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #0f0f0f;
+  --color-foreground: #f0ece4;
+  --color-surface: #1a1a1a;
+  --color-surface-hover: #242424;
+  --color-muted: #8a8a8a;
+  --color-accent: #d4a84b;
+  --color-accent-dim: #a8842e;
+  --color-crimson: #b84747;
+  --color-border: #2a2a2a;
+  --font-sans: "Microsoft YaHei", "PingFang SC", system-ui, -apple-system, sans-serif;
+  --font-serif: Georgia, "Microsoft YaHei", "SimSun", serif;
+  --font-mono: "Cascadia Code", Consolas, "Courier New", monospace;
+}
+
+body {
+  background: #0f0f0f;
+  color: #f0ece4;
+  font-family: "Microsoft YaHei", "PingFang SC", system-ui, -apple-system, sans-serif;
+}
